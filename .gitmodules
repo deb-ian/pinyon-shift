@@ -1,4 +1,4 @@
 [submodule "thirdparty/shiftglue-sdk"]
 	path = thirdparty/shiftglue-sdk
-	url = https://github.com/arcanite24/shiftglue-sdk
-	branch = main
+	url = https://github.com/deb-ian/shiftglue-sdk.git
+	branch = pinyon/type2-packet-skip
