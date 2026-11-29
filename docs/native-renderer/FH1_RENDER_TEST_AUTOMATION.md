@@ -244,6 +244,8 @@ visual baseline.
 These settings are passed with `--game-argument=` (or `-GameArguments` for
 `launch-preview.ps1`). All are off by default and stay out of timing runs,
 except the resolve read-back, which is on by default.
+`tools/summarize-gpu-profile.py` ranks the `--fh1_native_gpu_profile=true`
+profile windows a run's `runtime.log` holds.
 
 | Setting | Effect |
 | --- | --- |
